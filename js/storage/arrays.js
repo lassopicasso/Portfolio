@@ -25,13 +25,13 @@ export const featuredArray = [
   {
     id: "0",
     title: "Christmas Games",
-    text: "A collection of Christmas games. It's built with React and styled with CSS modules. It's a fun project that I built for the Christmas season for my nephews and aiming for a full release christmas 2024.",
+    text: "A collection of six Christmas mini-games with online Top 10 lists. It started as a fun project for my nephews. It's one React Native app, written in TypeScript and published as a website.",
     image: "../../images/christmasgames.jpg",
     url: "https://christmasGames.netlify.app/",
     github: "/",
     githubName: "",
-    javascript: "React",
-    css: "CSS modules",
+    javascript: "React Native, Expo",
+    css: "TypeScript",
   },
   {
     id: "1",
@@ -82,8 +82,8 @@ export const projectsArray = [
     url: "https://christmasGames.netlify.app/",
     github: "/",
     githubName: "",
-    javascript: "React TypeScript",
-    css: "CSS modules",
+    javascript: "React Native",
+    css: "StyleSheet",
   },
   {
     title: "Hangman World",
