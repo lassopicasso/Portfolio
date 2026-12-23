@@ -147,7 +147,8 @@ function sortProjects() {
   let filteredProjects = sortedProjects.filter((project) => {
     return (
       (project.css.toLowerCase() === filteredCSS || filteredCSS === "all") &&
-      (project.javascript.toLowerCase() === filteredJS || filteredJS === "all")
+      (project.javascript.toLowerCase().includes(filteredJS) ||
+        filteredJS === "all")
     );
   });
   createProjects(filteredProjects);
