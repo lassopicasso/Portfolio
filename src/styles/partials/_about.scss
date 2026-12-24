@@ -1,0 +1,67 @@
+@use "placeholder";
+
+#about {
+  position: relative;
+  max-width: 80%;
+  display: block;
+  align-items: center;
+  margin: auto;
+  @extend %section-hide;
+}
+
+#about.visible {
+  @extend %section-display;
+}
+
+.about__wrapper {
+  @extend %background;
+  max-width: 80%;
+  padding: 10px 20px 10px 20px;
+  &:hover {
+    @extend %background-hover;
+  }
+  .about__text {
+    padding-right: 38%;
+    line-height: 1.4;
+    span {
+      display: block;
+    }
+  }
+}
+
+.about__image-wrapper {
+  width: 45%;
+  position: absolute;
+  top: 60px;
+  right: 0%;
+}
+
+.about__image {
+  background-image: url(/images/profile.jpg);
+  max-width: 100%;
+  height: 380px;
+  background-size: cover;
+  background-position: 50%;
+  border-radius: 10px;
+}
+
+@media only screen and (max-width: 800px) {
+  #about {
+    max-width: 100%;
+  }
+  .about__image-wrapper {
+    position: static;
+    width: 100%;
+  }
+  .about__image {
+    max-width: 100%;
+    height: 300px;
+  }
+  .about__wrapper {
+    max-width: 100%;
+    padding-right: 20px;
+    .about__text {
+      padding-right: 0px;
+    }
+  }
+}
