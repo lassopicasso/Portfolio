@@ -8,12 +8,20 @@ const usesTechnology = (project: Project, technology: string) =>
     (name) => name === technology || name.startsWith(`${technology} `)
   );
 
-export const filterProjects = (projects: Project[], filters: string[]) =>
-  projects.filter((project) =>
-    filters.every(
-      (filter) => filter === "all" || usesTechnology(project, filter)
-    )
-  );
+export const filterProjects = (projects: Project[], technology?: string) =>
+  technology
+    ? projects.filter((project) => usesTechnology(project, technology))
+    : projects;
+
+// Technologies used by several projects, the most used first
+export const getFilters = (projects: Project[]) =>
+  [...new Set(projects.flatMap((project) => project.technologies))]
+    .map((technology) => ({
+      technology,
+      count: filterProjects(projects, technology).length,
+    }))
+    .filter(({ count }) => count > 1)
+    .sort((a, b) => b.count - a.count);
 
 export const sortProjects = (projects: Project[], order: SortOrder) =>
   projects.toSorted((a, b) =>
