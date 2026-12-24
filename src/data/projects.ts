@@ -7,7 +7,9 @@ export type FeaturedProject = {
   technologies: string[];
 };
 
-export type Project = Omit<FeaturedProject, "text"> & {
+export type Project = Omit<FeaturedProject, "text" | "url"> & {
+  // Left out when the website no longer works
+  url?: string;
   theme: string;
   date: string;
 };
@@ -75,7 +77,6 @@ export const projects: Project[] = [
     theme: "Booking service",
     date: "2022-10-03",
     image: "/images/holidaze.jpg",
-    url: "https://holidays.netlify.app",
     github: "https://github.com/lassopicasso/exam-2.git",
     technologies: ["React", "Sass"],
   },
@@ -94,7 +95,6 @@ export const projects: Project[] = [
     theme: "E-commerce",
     date: "2022-03-06",
     image: "/images/runningshoes.jpg",
-    url: "https://running-shoes.netlify.app",
     github: "https://github.com/lassopicasso/running-shoes.git",
     technologies: ["JavaScript", "Sass"],
   },
@@ -112,7 +112,6 @@ export const projects: Project[] = [
     theme: "Blog",
     date: "2021-10-09",
     image: "/images/blog.jpg",
-    url: "https://bloglaand.netlify.app",
     github: "https://github.com/lassopicasso/Project-Exam---updated.git",
     technologies: ["JavaScript", "CSS"],
   },
@@ -121,7 +120,6 @@ export const projects: Project[] = [
     theme: "E-commerce",
     date: "2021-02-06",
     image: "/images/rainydays.jpg",
-    url: "https://rainydayss.netlify.app",
     github: "https://github.com/lassopicasso/cross-course-project-update.git",
     technologies: ["JavaScript", "CSS"],
   },

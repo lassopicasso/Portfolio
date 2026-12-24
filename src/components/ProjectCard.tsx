@@ -11,7 +11,7 @@ const formatDate = (date: string) =>
 
 export const ProjectCard = ({ project }: { project: Project }) => (
   <article className="project">
-    <a className="project__image" href={project.url}>
+    <a className="project__image" href={project.url ?? project.github}>
       <img src={project.image} alt={`Screenshot of ${project.title}`} />
     </a>
     <div className="project__text">
@@ -21,7 +21,7 @@ export const ProjectCard = ({ project }: { project: Project }) => (
       </div>
       <Tags names={project.technologies} />
       <div className="project__links">
-        <a href={project.url}>Website</a>
+        {project.url && <a href={project.url}>Website</a>}
         {project.github && <a href={project.github}>GitHub</a>}
       </div>
     </div>
