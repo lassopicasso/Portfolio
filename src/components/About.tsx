@@ -9,9 +9,9 @@ export const About = ({ isVisible }: SectionProps) => (
       </div>
       <div className="about__text">
         <p>
-          When I was young, my dream was to become a professional fotballer, but
+          When I was young, my dream was to become a professional footballer, but
           that didn't happen. Since then, I've done other things; studied Sports
-          Science, got a MBA in finance and studied Information Technology. I've
+          Science, got an MBA in finance and studied Information Technology. I've
           been bartender, UCP assistant and financial controller. After the MBA I
           studied a year of Information Technology to strengthen my skills, and
           it was then I got my eyes opened to IT Development.{" "}

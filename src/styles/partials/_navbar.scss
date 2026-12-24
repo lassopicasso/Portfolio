@@ -60,7 +60,12 @@ header {
 
 .menu {
   display: none;
-  .fa-bars {
+  &__toggle {
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    font: inherit;
     cursor: pointer;
   }
   &__dropdown {
@@ -121,22 +126,4 @@ header {
     background-size: 173px 3px;
     background-position: 50px 80%;
   }
-}
-
-.sidebar {
-  display: none;
-  position: absolute;
-  z-index: -20;
-  right: 0;
-  font-size: 20px;
-  padding: 100% 60px;
-  top: 0;
-  background-color: rgba(15, 16, 48, 0.7);
-}
-
-.sidebar__menu {
-  position: absolute;
-  inset: 50vh 0;
-  text-align: center;
-  text-shadow: 4px 5px 4px red;
 }

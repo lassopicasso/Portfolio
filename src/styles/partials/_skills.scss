@@ -28,6 +28,11 @@
   padding: 0;
   position: absolute;
   &-link {
+    width: 100%;
+    border: none;
+    background: none;
+    font-family: inherit;
+    text-align: inherit;
     border-left: 3px solid getColor(link);
     padding: 15px 10px;
     color: getColor(link);
@@ -87,6 +92,7 @@
       border-color: getColor(active);
       padding-left: 10px;
       padding-top: 5px;
+      padding-bottom: 25px;
     }
   }
 }

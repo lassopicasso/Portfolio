@@ -12,14 +12,16 @@ export const Skills = ({ isVisible }: SectionProps) => {
       <div className="skills">
         <ul className="skills__nav">
           {skills.map((skill) => (
-            <li
-              key={skill.title}
-              className={`skills__nav-link ${
-                skill === selectedSkill ? "skills__nav-link--active" : ""
-              }`}
-              onClick={() => setSelectedSkill(skill)}
-            >
-              {skill.title}
+            <li key={skill.title}>
+              <button
+                className={`skills__nav-link ${
+                  skill === selectedSkill ? "skills__nav-link--active" : ""
+                }`}
+                aria-pressed={skill === selectedSkill}
+                onClick={() => setSelectedSkill(skill)}
+              >
+                {skill.title}
+              </button>
             </li>
           ))}
         </ul>

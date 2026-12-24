@@ -8,9 +8,10 @@ export const useMobileHeader = () => {
 
   useEffect(() => {
     const handleClick = (event: MouseEvent) => {
-      const isMenuIcon =
-        event.target instanceof Element && event.target.matches(".fa-bars");
-      setIsMenuOpen((isOpen) => isMenuIcon && !isOpen);
+      const isMenuButton =
+        event.target instanceof Element &&
+        event.target.closest(".menu__toggle") !== null;
+      setIsMenuOpen((isOpen) => isMenuButton && !isOpen);
     };
 
     let previousScroll = window.scrollY;

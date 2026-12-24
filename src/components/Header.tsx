@@ -9,7 +9,7 @@ export const Header = ({ activeSection }: HeaderProps) => {
   return (
     <header style={{ top: isHidden ? -100 : 0 }}>
       <div className="header__container">
-        <a onClick={() => window.scrollTo(0, 0)}>
+        <a href="#">
           <div className="logo">LW</div>
         </a>
         <div className="nav">
@@ -27,7 +27,13 @@ export const Header = ({ activeSection }: HeaderProps) => {
           </ul>
         </div>
         <div className="menu">
-          <i className={`fas fa-bars ${isMenuOpen ? "active" : ""}`} />
+          <button
+            className="menu__toggle"
+            aria-label="Menu"
+            aria-expanded={isMenuOpen}
+          >
+            <i className={`fas fa-bars ${isMenuOpen ? "active" : ""}`} />
+          </button>
           <ul
             className="menu__dropdown"
             style={{ display: isMenuOpen ? "block" : "none" }}
@@ -38,9 +44,6 @@ export const Header = ({ activeSection }: HeaderProps) => {
               </li>
             ))}
           </ul>
-        </div>
-        <div className="sidebar">
-          <div className="sidebar__menu">Sidebar under building</div>
         </div>
       </div>
     </header>
