@@ -24,7 +24,8 @@ export const skills: Skill[] = [
   {
     title: "Design",
     paragraphs: [
-      "I've designed my own projects myself. With tools like Adobe XD, and by following design principles, I aim for websites that look nice and are easy to use, with both UX and UI in focus.",
+      "At Digdir, I work closely with designers.",
+      "I've designed my own projects myself, with tools like Adobe XD. I aim for websites that look nice and are easy to use, with both UX and UI in focus.",
     ],
     keywords: ["Adobe XD,", "UX,", "UI"],
   },
