@@ -11,9 +11,10 @@ export const About = ({ isVisible }: SectionProps) => (
         <p>
           I'm a frontend developer at the Norwegian Digitalisation Agency
           (Digdir) in Oslo, where I've worked since February 2023. I'm part of
-          the Arbeidsflate team, which develops Altinn Inbox. We also contribute
-          to Altinn Components, which we develop together with other teams.
-          Before that, I worked on Altinn 3 in Altinn Studio.{" "}
+          Arbeidsflate, a small team with a big responsibility: developing Altinn
+          Inbox. We also contribute to Altinn Components, which we develop
+          together with other teams. Before that, I was part of the much larger
+          Altinn Studio team, working on Altinn 3.{" "}
           <span>
             I like building user-friendly products and solving problems that make
             a positive difference in people's everyday lives.
