@@ -3,7 +3,7 @@ import { SocialMedia } from "./SocialMedia";
 
 // The text is typed one character at a time, and each link in one step
 const STEPS = [
-  ..."Hi! I'm Lars and a Front-end developer. Here you can get to ",
+  ..."Hi! I'm Lars, a frontend developer. Here you can get to ",
   <a key="about" href="#about">
     know me
   </a>,
@@ -14,7 +14,8 @@ const STEPS = [
   ".",
 ];
 
-const PAUSES = { 4: 600, 49: 650 };
+// Pauses after "Hi! " and after the first sentence
+const PAUSES = { 4: 600, 36: 650 };
 
 export const Welcome = () => {
   const typedSteps = useTypewriter(STEPS.length, PAUSES);
