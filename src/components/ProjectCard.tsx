@@ -1,4 +1,5 @@
 import type { Project } from "../data/projects";
+import { Tags } from "./Tags";
 
 const formatDate = (date: string) =>
   new Date(date).toLocaleDateString("no-NO", {
@@ -9,25 +10,20 @@ const formatDate = (date: string) =>
   });
 
 export const ProjectCard = ({ project }: { project: Project }) => (
-  <div className="project">
-    <a
-      className="project__link"
-      href={project.url}
-      aria-label={project.title}
-      style={{ backgroundImage: `url("${project.image}")` }}
-    />
+  <article className="project">
+    <a className="project__image" href={project.url}>
+      <img src={project.image} alt={`Screenshot of ${project.title}`} />
+    </a>
     <div className="project__text">
-      <div className="project__text--header">
+      <div className="project__header">
         <h3>{project.title}</h3>
         <span className="project__date">{formatDate(project.date)}</span>
       </div>
-      <div>
-        JS: {project.javascript} - CSS: {project.css}
-      </div>
+      <Tags names={project.technologies} />
       <div className="project__links">
-        <a href={project.url}>Website</a>{" "}
-        {project.github && <a href={project.github}>{project.githubName}</a>}
+        <a href={project.url}>Website</a>
+        {project.github && <a href={project.github}>GitHub</a>}
       </div>
     </div>
-  </div>
+  </article>
 );

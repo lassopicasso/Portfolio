@@ -14,7 +14,7 @@ export const AllProjects = () => {
   const [css, setCss] = useState("all");
 
   const visibleProjects = sortProjects(
-    filterProjects(projects, javascript, css),
+    filterProjects(projects, [javascript, css]),
     sortOrder
   );
 
@@ -48,8 +48,8 @@ export const AllProjects = () => {
                 onChange={(event) => setJavascript(event.target.value)}
               >
                 <option value="all">JavaScript</option>
-                <option value="vanilla">Vanilla</option>
-                <option value="react">React</option>
+                <option value="JavaScript">Vanilla</option>
+                <option value="React">React</option>
               </select>
             </div>
             <div>
@@ -59,9 +59,9 @@ export const AllProjects = () => {
                 onChange={(event) => setCss(event.target.value)}
               >
                 <option value="all">CSS</option>
-                <option value="vanilla">Vanilla</option>
-                <option value="scss">Scss</option>
-                <option value="bootstrap">Bootstrap</option>
+                <option value="CSS">Vanilla</option>
+                <option value="Sass">Scss</option>
+                <option value="Bootstrap">Bootstrap</option>
               </select>
             </div>
           </div>

@@ -4,9 +4,7 @@ export type FeaturedProject = {
   image: string;
   url: string;
   github?: string;
-  githubName?: string;
-  javascript: string;
-  css: string;
+  technologies: string[];
 };
 
 export type Project = Omit<FeaturedProject, "text"> & {
@@ -20,8 +18,7 @@ export const featuredProjects: FeaturedProject[] = [
     text: "A collection of six Christmas mini-games with online Top 10 lists. It started as a fun project for my nephews. It's one React Native app, written in TypeScript and published as a website.",
     image: "/images/christmasgames.jpg",
     url: "https://christmasGames.netlify.app/",
-    javascript: "React Native, Expo",
-    css: "TypeScript",
+    technologies: ["React Native", "Expo", "TypeScript"],
   },
   {
     title: "Hangman World",
@@ -29,9 +26,7 @@ export const featuredProjects: FeaturedProject[] = [
     image: "/images/hangman-world.jpg",
     url: "https://hangman-world.netlify.app/",
     github: "https://github.com/lassopicasso/hangman-world.git",
-    githubName: "HangMan",
-    javascript: "React",
-    css: "Scss",
+    technologies: ["React", "Sass"],
   },
   // {
   //   title: "Holidaze",
@@ -39,8 +34,7 @@ export const featuredProjects: FeaturedProject[] = [
   //   image: "/images/holidaze.jpg",
   //   url: "https://holidays.netlify.app",
   //   github: "https://github.com/lassopicasso/exam-2.git",
-  //   javascript: "React",
-  //   css: "Scss",
+  //   technologies: ["React", "Sass"],
   // },
   // {
   //   title: "Blogland",
@@ -48,8 +42,7 @@ export const featuredProjects: FeaturedProject[] = [
   //   image: "/images/blog.jpg",
   //   url: "https://bloglaand.netlify.app",
   //   github: "https://github.com/lassopicasso/Project-Exam---updated.git",
-  //   javascript: "JS Vanilla",
-  //   css: "CSS",
+  //   technologies: ["JavaScript", "CSS"],
   // },
   // {
   //   title: "Weatherish",
@@ -66,8 +59,7 @@ export const projects: Project[] = [
     date: "2023-12-23",
     image: "/images/christmasgames.jpg",
     url: "https://christmasGames.netlify.app/",
-    javascript: "React Native",
-    css: "StyleSheet",
+    technologies: ["React Native", "Expo", "TypeScript"],
   },
   {
     title: "Hangman World",
@@ -76,9 +68,7 @@ export const projects: Project[] = [
     image: "/images/hangman-world.jpg",
     url: "https://hangman-world.netlify.app/",
     github: "https://github.com/lassopicasso/hangman-world.git",
-    githubName: "Repo: Hangman World",
-    javascript: "React",
-    css: "Scss",
+    technologies: ["React", "Sass"],
   },
   {
     title: "Holidaze",
@@ -87,9 +77,7 @@ export const projects: Project[] = [
     image: "/images/holidaze.jpg",
     url: "https://holidays.netlify.app",
     github: "https://github.com/lassopicasso/exam-2.git",
-    githubName: "Repo: Holidaze",
-    javascript: "React",
-    css: "Scss",
+    technologies: ["React", "Sass"],
   },
   {
     title: "Weatherish",
@@ -99,9 +87,7 @@ export const projects: Project[] = [
     url: "https://forecastsweather.netlify.app",
     github:
       "https://github.com/lassopicasso/WeatherForecast---React-Project.git",
-    githubName: "Whatever Weather",
-    javascript: "React",
-    css: "Bootstrap",
+    technologies: ["React", "Bootstrap"],
   },
   {
     title: "Running Shoes",
@@ -110,9 +96,7 @@ export const projects: Project[] = [
     image: "/images/runningshoes.jpg",
     url: "https://running-shoes.netlify.app",
     github: "https://github.com/lassopicasso/running-shoes.git",
-    githubName: "Flying Shoes",
-    javascript: "Vanilla",
-    css: "Scss",
+    technologies: ["JavaScript", "Sass"],
   },
   {
     title: "Community Museum",
@@ -121,9 +105,7 @@ export const projects: Project[] = [
     image: "/images/museum.jpg",
     url: "https://communitymuseumm.netlify.app",
     github: "https://github.com/lassopicasso/semester-project-1-updated.git",
-    githubName: "Museum of Exploring",
-    javascript: "Vanilla",
-    css: "Vanilla",
+    technologies: ["JavaScript", "CSS"],
   },
   {
     title: "Blogland",
@@ -132,9 +114,7 @@ export const projects: Project[] = [
     image: "/images/blog.jpg",
     url: "https://bloglaand.netlify.app",
     github: "https://github.com/lassopicasso/Project-Exam---updated.git",
-    githubName: "Landblog",
-    javascript: "Vanilla",
-    css: "Vanilla",
+    technologies: ["JavaScript", "CSS"],
   },
   {
     title: "RainyDays",
@@ -143,8 +123,6 @@ export const projects: Project[] = [
     image: "/images/rainydays.jpg",
     url: "https://rainydayss.netlify.app",
     github: "https://github.com/lassopicasso/cross-course-project-update.git",
-    githubName: "Bergen",
-    javascript: "Vanilla",
-    css: "Vanilla",
+    technologies: ["JavaScript", "CSS"],
   },
 ];
