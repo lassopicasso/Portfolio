@@ -1,9 +1,9 @@
 @use "variables" as *;
 @use "placeholder";
 
-/*Hobby Projects*/
+/*Personal Projects*/
 
-.hobby__controls {
+.personal__controls {
   @extend %background;
   display: flex;
   flex-wrap: wrap;
@@ -14,14 +14,14 @@
   padding: 8px;
 }
 
-.hobby__filters {
+.personal__filters {
   display: flex;
   flex-wrap: wrap;
   gap: 4px;
 }
 
-.hobby__filter,
-.hobby__sort {
+.personal__filter,
+.personal__sort {
   padding: 9px 16px;
   border: none;
   border-radius: 7px;
@@ -36,28 +36,37 @@
   }
 }
 
-.hobby__filter--active,
-.hobby__filter--active:hover {
+.personal__filter--active,
+.personal__filter--active:hover {
   background-color: getColor(active);
   color: black;
 }
 
-.hobby__count {
+.personal__count {
   margin-left: 7px;
   font-size: 14px;
   opacity: 0.75;
 }
 
-.hobby__sort i {
+.personal__sort i {
   margin-right: 8px;
   color: getColor(link);
 }
 
-.hobby__wrapper {
+.personal__wrapper {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
+}
+
+.personal__groups {
+  display: grid;
+  gap: 35px;
   animation: show-projects 0.4s ease-out;
+  > div {
+    display: grid;
+    gap: 12px;
+  }
 }
 
 @keyframes show-projects {
@@ -68,7 +77,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hobby__wrapper {
+  .personal__groups {
     animation: none;
   }
 }
@@ -120,25 +129,25 @@
 }
 
 @media only screen and (max-width: 1000px) {
-  .hobby__wrapper {
+  .personal__wrapper {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media only screen and (max-width: 500px) {
-  .hobby__wrapper {
+  .personal__wrapper {
     grid-template-columns: minmax(0, 1fr);
   }
-  .hobby__filters {
+  .personal__filters {
     width: 100%;
   }
-  .hobby__filter {
+  .personal__filter {
     flex: auto;
     padding: 9px 8px;
   }
-  .hobby__count {
+  .personal__count {
     display: none;
   }
-  .hobby__sort {
+  .personal__sort {
     width: 100%;
     background-color: rgba(0, 0, 0, 0.25);
   }

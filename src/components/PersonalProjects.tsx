@@ -16,7 +16,12 @@ const FILTERS = [
   })),
 ];
 
-export const HobbyProjects = () => {
+const GROUPS = [
+  { category: "hobby", title: "Hobby" },
+  { category: "study", title: "From My Studies" },
+] as const;
+
+export const PersonalProjects = () => {
   const [sortOrder, setSortOrder] = useState<SortOrder>("newest");
   const [selectedTechnology, setSelectedTechnology] = useState<string>();
 
@@ -25,37 +30,43 @@ export const HobbyProjects = () => {
     filterProjects(projects, selectedTechnology),
     sortOrder
   );
+  const visibleGroups = GROUPS.map((group) => ({
+    ...group,
+    projects: visibleProjects.filter(
+      ({ category }) => category === group.category
+    ),
+  })).filter((group) => group.projects.length > 0);
 
   return (
     <div>
-      <h3>Hobby Projects</h3>
+      <h3>Personal Projects</h3>
       <p className="projects__intro">
-        Things I've built on my own, and projects from my front-end studies.
+        Things I've built in my spare time and during my front-end studies.
       </p>
-      <div className="hobby__controls">
+      <div className="personal__controls">
         <div
-          className="hobby__filters"
+          className="personal__filters"
           role="group"
           aria-label="Filter projects by technology"
         >
           {FILTERS.map(({ label, technology, count }) => (
             <button
               key={label}
-              className={`hobby__filter ${
+              className={`personal__filter ${
                 technology === selectedTechnology
-                  ? "hobby__filter--active"
+                  ? "personal__filter--active"
                   : ""
               }`}
               aria-pressed={technology === selectedTechnology}
               onClick={() => setSelectedTechnology(technology)}
             >
               {label}
-              <span className="hobby__count">{count}</span>
+              <span className="personal__count">{count}</span>
             </button>
           ))}
         </div>
         <button
-          className="hobby__sort"
+          className="personal__sort"
           onClick={() => setSortOrder(isNewestFirst ? "oldest" : "newest")}
         >
           <i
@@ -69,10 +80,17 @@ export const HobbyProjects = () => {
       {/* The key restarts the fade when the filter or order changes */}
       <div
         key={`${selectedTechnology}-${sortOrder}`}
-        className="hobby__wrapper"
+        className="personal__groups"
       >
-        {visibleProjects.map((project) => (
-          <ProjectCard key={project.title} project={project} />
+        {visibleGroups.map((group) => (
+          <div key={group.category}>
+            <h4>{group.title}</h4>
+            <div className="personal__wrapper">
+              {group.projects.map((project) => (
+                <ProjectCard key={project.title} project={project} />
+              ))}
+            </div>
+          </div>
         ))}
       </div>
     </div>

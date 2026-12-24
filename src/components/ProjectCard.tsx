@@ -16,7 +16,7 @@ export const ProjectCard = ({ project }: { project: Project }) => (
     </a>
     <div className="project__text">
       <div className="project__header">
-        <h4>{project.title}</h4>
+        <h5>{project.title}</h5>
         <span className="project__date">{formatDate(project.date)}</span>
       </div>
       <p>{project.text}</p>

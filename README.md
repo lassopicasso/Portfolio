@@ -21,4 +21,4 @@ The site opens at http://localhost:5173.
 | `yarn build` | Type-checks and builds the website, to `dist/` |
 | `yarn preview` | Shows the built website locally |
 
-Hobby projects are listed in `src/data/projects.ts` and work projects in `src/data/workProjects.ts`, with their images in `public/images/`.
+Hobby and study projects are listed in `src/data/projects.ts` and work projects in `src/data/workProjects.ts`, with their images in `public/images/`.

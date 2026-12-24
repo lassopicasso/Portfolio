@@ -1,5 +1,5 @@
 import { workProjects } from "../data/workProjects";
-import { HobbyProjects } from "./HobbyProjects";
+import { PersonalProjects } from "./PersonalProjects";
 import { Section, type SectionProps } from "./Section";
 import { WorkCard } from "./WorkCard";
 
@@ -13,6 +13,6 @@ export const Projects = ({ isVisible }: SectionProps) => (
     {workProjects.map((project) => (
       <WorkCard key={project.title} project={project} />
     ))}
-    <HobbyProjects />
+    <PersonalProjects />
   </Section>
 );

@@ -1,5 +1,6 @@
 export type Project = {
   title: string;
+  category: "hobby" | "study";
   text: string;
   date: string;
   image: string;
@@ -12,6 +13,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: "Christmas Games",
+    category: "hobby",
     text: "Six mini-games with online Top 10 lists. It started as a fun project for my nephews.",
     date: "2023-12-23",
     image: "/images/christmasgames.jpg",
@@ -20,6 +22,7 @@ export const projects: Project[] = [
   },
   {
     title: "Hangman World",
+    category: "hobby",
     text: "Guess the capitals, on one continent or in the whole world.",
     date: "2022-11-05",
     image: "/images/hangman-world.jpg",
@@ -29,6 +32,7 @@ export const projects: Project[] = [
   },
   {
     title: "Holidaze",
+    category: "study",
     text: "A booking site for the Bergen area. My final exam project.",
     date: "2022-10-03",
     image: "/images/holidaze.jpg",
@@ -37,6 +41,7 @@ export const projects: Project[] = [
   },
   {
     title: "Weatherish",
+    category: "hobby",
     text: "A weather forecast with a 24-hour chart, the days ahead and favorite places.",
     date: "2022-07-30",
     image: "/images/weatherforecast.jpg",
@@ -47,6 +52,7 @@ export const projects: Project[] = [
   },
   {
     title: "Running Shoes",
+    category: "study",
     text: "An online shoe store with admin tools.",
     date: "2022-03-06",
     image: "/images/runningshoes.jpg",
@@ -55,6 +61,7 @@ export const projects: Project[] = [
   },
   {
     title: "Community Museum",
+    category: "study",
     text: "A website for a community science museum.",
     date: "2021-02-28",
     image: "/images/museum.jpg",
@@ -64,6 +71,7 @@ export const projects: Project[] = [
   },
   {
     title: "Blogland",
+    category: "study",
     text: "A blog about strategy games, with WordPress as the CMS.",
     date: "2021-10-09",
     image: "/images/blog.jpg",
@@ -72,6 +80,7 @@ export const projects: Project[] = [
   },
   {
     title: "RainyDays",
+    category: "study",
     text: "An online store for rain jackets.",
     date: "2021-02-06",
     image: "/images/rainydays.jpg",
