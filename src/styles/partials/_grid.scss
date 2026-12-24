@@ -123,6 +123,10 @@
     align-items: baseline;
     justify-content: space-between;
   }
+  &__date {
+    font-size: 15px;
+    opacity: 0.85;
+  }
   &__links {
     margin-top: auto;
   }

@@ -26,6 +26,6 @@ export const getFilters = (projects: Project[]) =>
 export const sortProjects = (projects: Project[], order: SortOrder) =>
   projects.toSorted((a, b) =>
     order === "newest"
-      ? b.date.localeCompare(a.date)
-      : a.date.localeCompare(b.date)
+      ? b.updated.localeCompare(a.updated)
+      : a.updated.localeCompare(b.updated)
   );

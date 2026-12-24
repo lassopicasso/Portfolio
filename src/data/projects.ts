@@ -2,7 +2,8 @@ export type Project = {
   title: string;
   category: "hobby" | "study";
   text: string;
-  date: string;
+  // Date of the last code change
+  updated: string;
   image: string;
   // Left out when the website no longer works
   url?: string;
@@ -15,7 +16,7 @@ export const projects: Project[] = [
     title: "Christmas Games",
     category: "hobby",
     text: "Six mini-games with online Top 10 lists. It started as a fun project for my nephews.",
-    date: "2023-12-23",
+    updated: "2026-12-24",
     image: "/images/christmasgames.jpg",
     url: "https://christmasGames.netlify.app/",
     technologies: ["React Native", "Expo", "TypeScript"],
@@ -24,7 +25,7 @@ export const projects: Project[] = [
     title: "Hangman World",
     category: "hobby",
     text: "Guess the capitals, on one continent or in the whole world.",
-    date: "2022-11-05",
+    updated: "2022-11-10",
     image: "/images/hangman-world.jpg",
     url: "https://hangman-world.netlify.app/",
     github: "https://github.com/lassopicasso/hangman-world.git",
@@ -34,7 +35,7 @@ export const projects: Project[] = [
     title: "Holidaze",
     category: "study",
     text: "A booking site for the Bergen area. My final exam project.",
-    date: "2022-10-03",
+    updated: "2022-09-30",
     image: "/images/holidaze.jpg",
     github: "https://github.com/lassopicasso/exam-2.git",
     technologies: ["React", "Sass"],
@@ -43,7 +44,7 @@ export const projects: Project[] = [
     title: "Weatherish",
     category: "hobby",
     text: "A weather forecast with a 24-hour chart, the days ahead and favorite places.",
-    date: "2022-07-30",
+    updated: "2022-08-15",
     image: "/images/weatherforecast.jpg",
     url: "https://forecastsweather.netlify.app",
     github:
@@ -54,7 +55,7 @@ export const projects: Project[] = [
     title: "Running Shoes",
     category: "study",
     text: "An online shoe store with admin tools.",
-    date: "2022-03-06",
+    updated: "2022-08-21",
     image: "/images/runningshoes.jpg",
     github: "https://github.com/lassopicasso/running-shoes.git",
     technologies: ["JavaScript", "Sass"],
@@ -63,7 +64,7 @@ export const projects: Project[] = [
     title: "Community Museum",
     category: "study",
     text: "A website for a community science museum.",
-    date: "2021-02-28",
+    updated: "2021-10-05",
     image: "/images/museum.jpg",
     url: "https://communitymuseumm.netlify.app",
     github: "https://github.com/lassopicasso/semester-project-1-updated.git",
@@ -73,7 +74,7 @@ export const projects: Project[] = [
     title: "Blogland",
     category: "study",
     text: "A blog about strategy games, with WordPress as the CMS.",
-    date: "2021-10-09",
+    updated: "2022-04-13",
     image: "/images/blog.jpg",
     github: "https://github.com/lassopicasso/Project-Exam---updated.git",
     technologies: ["JavaScript", "CSS"],
@@ -82,7 +83,7 @@ export const projects: Project[] = [
     title: "RainyDays",
     category: "study",
     text: "An online store for rain jackets.",
-    date: "2021-02-06",
+    updated: "2022-04-11",
     image: "/images/rainydays.jpg",
     github: "https://github.com/lassopicasso/cross-course-project-update.git",
     technologies: ["JavaScript", "CSS"],
