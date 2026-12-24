@@ -9,8 +9,5 @@ export const SocialMedia = ({ className = "" }: { className?: string }) => (
     >
       <i className="fab fa-linkedin" />
     </a>
-    <a className="social-media__cv" href="/CV-portfolio.pdf">
-      CV
-    </a>
   </div>
 );

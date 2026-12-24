@@ -9,23 +9,27 @@ export const About = ({ isVisible }: SectionProps) => (
       </div>
       <div className="about__text">
         <p>
-          When I was young, my dream was to become a professional footballer, but
-          that didn't happen. Since then, I've done other things; studied Sports
-          Science, got an MBA in finance and studied Information Technology. I've
-          been bartender, UCP assistant and financial controller. After the MBA I
-          studied a year of Information Technology to strengthen my skills, and
-          it was then I got my eyes opened to IT Development.{" "}
+          I'm a frontend developer at the Norwegian Digitalisation Agency
+          (Digdir) in Oslo, where I've worked since February 2023. I'm part of
+          the Arbeidsflate team, which develops Altinn Inbox. We also contribute
+          to Altinn Components, which we develop together with other teams.
+          Before that, I worked on Altinn 3 in Altinn Studio.{" "}
           <span>
-            It allows me to solve challenges by creating elements and functions
-            that others can enjoy using.
+            I like building user-friendly products and solving problems that make
+            a positive difference in people's everyday lives.
           </span>
         </p>
         <p>
-          Now, October 16th, I've finished my 2-year studies in Front-end
-          development. Here I've learned the A to Z steps in developing websites.
-          Design, prototype and with main focus on building the websites. Check
-          out my <a href="#">links at top</a> and my skills and projects below if
-          you want to learn more. 😊
+          My way here wasn't a straight line. When I was young, my dream was to
+          become a professional footballer. Instead I studied sports science, got
+          an MBA in finance and worked as a financial controller. A year of
+          information technology opened my eyes to development, and I went on to
+          complete a 2-year program in front-end development in 2022. I also work
+          part-time as a personal assistant.
+        </p>
+        <p>
+          Check out my <a href="#">links at the top</a>, and my skills and
+          projects below, if you want to know more. 😊
         </p>
       </div>
     </div>
