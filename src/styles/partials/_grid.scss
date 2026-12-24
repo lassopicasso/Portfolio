@@ -1,9 +1,9 @@
 @use "variables" as *;
 @use "placeholder";
 
-/*All Projects*/
+/*Hobby Projects*/
 
-.all-projects__controls {
+.hobby__controls {
   @extend %background;
   display: flex;
   flex-wrap: wrap;
@@ -14,14 +14,14 @@
   padding: 8px;
 }
 
-.all-projects__filters {
+.hobby__filters {
   display: flex;
   flex-wrap: wrap;
   gap: 4px;
 }
 
-.all-projects__filter,
-.all-projects__sort {
+.hobby__filter,
+.hobby__sort {
   padding: 9px 16px;
   border: none;
   border-radius: 7px;
@@ -36,24 +36,24 @@
   }
 }
 
-.all-projects__filter--active,
-.all-projects__filter--active:hover {
+.hobby__filter--active,
+.hobby__filter--active:hover {
   background-color: getColor(active);
   color: black;
 }
 
-.all-projects__count {
+.hobby__count {
   margin-left: 7px;
   font-size: 14px;
   opacity: 0.75;
 }
 
-.all-projects__sort i {
+.hobby__sort i {
   margin-right: 8px;
   color: getColor(link);
 }
 
-.all-projects__wrapper {
+.hobby__wrapper {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
@@ -68,7 +68,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .all-projects__wrapper {
+  .hobby__wrapper {
     animation: none;
   }
 }
@@ -81,21 +81,38 @@
   &:hover {
     @extend %background-hover;
   }
+  &__image {
+    display: block;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      transition: 0.3s;
+    }
+    &:hover img {
+      transform: scale(1.05);
+    }
+  }
   &__text {
     display: flex;
     flex: 1;
     flex-direction: column;
     gap: 12px;
     padding: 15px;
+    p {
+      margin: 0;
+      font-size: 16px;
+    }
   }
   &__header {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
-    h3 {
-      margin: 0 !important;
-    }
   }
   &__links {
     margin-top: auto;
@@ -103,25 +120,25 @@
 }
 
 @media only screen and (max-width: 1000px) {
-  .all-projects__wrapper {
+  .hobby__wrapper {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media only screen and (max-width: 500px) {
-  .all-projects__wrapper {
+  .hobby__wrapper {
     grid-template-columns: minmax(0, 1fr);
   }
-  .all-projects__filters {
+  .hobby__filters {
     width: 100%;
   }
-  .all-projects__filter {
+  .hobby__filter {
     flex: auto;
     padding: 9px 8px;
   }
-  .all-projects__count {
+  .hobby__count {
     display: none;
   }
-  .all-projects__sort {
+  .hobby__sort {
     width: 100%;
     background-color: rgba(0, 0, 0, 0.25);
   }

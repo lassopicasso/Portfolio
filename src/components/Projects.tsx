@@ -1,19 +1,18 @@
-import { featuredProjects } from "../data/projects";
-import { AllProjects } from "./AllProjects";
-import { FeaturedCard } from "./FeaturedCard";
+import { workProjects } from "../data/workProjects";
+import { HobbyProjects } from "./HobbyProjects";
 import { Section, type SectionProps } from "./Section";
+import { WorkCard } from "./WorkCard";
 
 export const Projects = ({ isVisible }: SectionProps) => (
   <Section id="projects" isVisible={isVisible}>
     <h2>03. My Projects</h2>
-    <div className="featured">
-      <h3>Featured Projects</h3>
-      <div className="featured__projects">
-        {featuredProjects.map((project) => (
-          <FeaturedCard key={project.title} project={project} />
-        ))}
-      </div>
-    </div>
-    <AllProjects />
+    <h3>At Work</h3>
+    <p className="projects__intro">
+      Public services I've helped build at Digdir. The code is open source.
+    </p>
+    {workProjects.map((project) => (
+      <WorkCard key={project.title} project={project} />
+    ))}
+    <HobbyProjects />
   </Section>
 );

@@ -16,7 +16,7 @@ const FILTERS = [
   })),
 ];
 
-export const AllProjects = () => {
+export const HobbyProjects = () => {
   const [sortOrder, setSortOrder] = useState<SortOrder>("newest");
   const [selectedTechnology, setSelectedTechnology] = useState<string>();
 
@@ -27,32 +27,35 @@ export const AllProjects = () => {
   );
 
   return (
-    <div className="all-projects">
-      <h3>All Projects</h3>
-      <div className="all-projects__controls">
+    <div>
+      <h3>Hobby Projects</h3>
+      <p className="projects__intro">
+        Things I've built on my own, and projects from my front-end studies.
+      </p>
+      <div className="hobby__controls">
         <div
-          className="all-projects__filters"
+          className="hobby__filters"
           role="group"
           aria-label="Filter projects by technology"
         >
           {FILTERS.map(({ label, technology, count }) => (
             <button
               key={label}
-              className={`all-projects__filter ${
+              className={`hobby__filter ${
                 technology === selectedTechnology
-                  ? "all-projects__filter--active"
+                  ? "hobby__filter--active"
                   : ""
               }`}
               aria-pressed={technology === selectedTechnology}
               onClick={() => setSelectedTechnology(technology)}
             >
               {label}
-              <span className="all-projects__count">{count}</span>
+              <span className="hobby__count">{count}</span>
             </button>
           ))}
         </div>
         <button
-          className="all-projects__sort"
+          className="hobby__sort"
           onClick={() => setSortOrder(isNewestFirst ? "oldest" : "newest")}
         >
           <i
@@ -66,7 +69,7 @@ export const AllProjects = () => {
       {/* The key restarts the fade when the filter or order changes */}
       <div
         key={`${selectedTechnology}-${sortOrder}`}
-        className="all-projects__wrapper"
+        className="hobby__wrapper"
       >
         {visibleProjects.map((project) => (
           <ProjectCard key={project.title} project={project} />

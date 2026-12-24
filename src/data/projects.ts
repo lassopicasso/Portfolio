@@ -1,63 +1,18 @@
-export type FeaturedProject = {
+export type Project = {
   title: string;
   text: string;
+  date: string;
   image: string;
-  url: string;
+  // Left out when the website no longer works
+  url?: string;
   github?: string;
   technologies: string[];
 };
 
-export type Project = Omit<FeaturedProject, "text" | "url"> & {
-  // Left out when the website no longer works
-  url?: string;
-  theme: string;
-  date: string;
-};
-
-export const featuredProjects: FeaturedProject[] = [
-  {
-    title: "Christmas Games",
-    text: "A collection of six Christmas mini-games with online Top 10 lists. It started as a fun project for my nephews. It's one React Native app, written in TypeScript and published as a website.",
-    image: "/images/christmasgames.jpg",
-    url: "https://christmasGames.netlify.app/",
-    technologies: ["React Native", "Expo", "TypeScript"],
-  },
-  {
-    title: "Hangman World",
-    text: "Hangman game that makes geography fun. Choose a continent or the world. It uses an API with capitals around the world. If the player gets a top 10 score, it will be saved in a REST API that is built in strapi and displayed on the top 10-page",
-    image: "/images/hangman-world.jpg",
-    url: "https://hangman-world.netlify.app/",
-    github: "https://github.com/lassopicasso/hangman-world.git",
-    technologies: ["React", "Sass"],
-  },
-  // {
-  //   title: "Holidaze",
-  //   text: "Final exam in my studies. Built a booking website for the Bergen area. Strapi and heroku as back-end. The website consists of both visitor- and admin-facing pages. It let visitors send enquiries to accommodation owners, post/read reviews of accommodation.",
-  //   image: "/images/holidaze.jpg",
-  //   url: "https://holidays.netlify.app",
-  //   github: "https://github.com/lassopicasso/exam-2.git",
-  //   technologies: ["React", "Sass"],
-  // },
-  // {
-  //   title: "Blogland",
-  //   text: "A design that covers nicely the theme of this website. Easy to navigate with sort functions that gives a good usability when searching for content. The website use headless CMS from WordPress.",
-  //   image: "/images/blog.jpg",
-  //   url: "https://bloglaand.netlify.app",
-  //   github: "https://github.com/lassopicasso/Project-Exam---updated.git",
-  //   technologies: ["JavaScript", "CSS"],
-  // },
-  // {
-  //   title: "Weatherish",
-  //   text: "React Project. Weather forecast which includes current weather info, 24 hours chart, 8 days interactive forecast and a favorite page with your chosen places. Much work laid down on handle the data from API by using React.",
-  //   image: "/images/weatherforecast.jpg",
-  //   url: "https://forecastsweather.netlify.app/",
-  // },
-];
-
 export const projects: Project[] = [
   {
     title: "Christmas Games",
-    theme: "Memory game",
+    text: "Six mini-games with online Top 10 lists. It started as a fun project for my nephews.",
     date: "2023-12-23",
     image: "/images/christmasgames.jpg",
     url: "https://christmasGames.netlify.app/",
@@ -65,7 +20,7 @@ export const projects: Project[] = [
   },
   {
     title: "Hangman World",
-    theme: "Quiz game",
+    text: "Guess the capitals, on one continent or in the whole world.",
     date: "2022-11-05",
     image: "/images/hangman-world.jpg",
     url: "https://hangman-world.netlify.app/",
@@ -74,7 +29,7 @@ export const projects: Project[] = [
   },
   {
     title: "Holidaze",
-    theme: "Booking service",
+    text: "A booking site for the Bergen area. My final exam project.",
     date: "2022-10-03",
     image: "/images/holidaze.jpg",
     github: "https://github.com/lassopicasso/exam-2.git",
@@ -82,7 +37,7 @@ export const projects: Project[] = [
   },
   {
     title: "Weatherish",
-    theme: "Weather service",
+    text: "A weather forecast with a 24-hour chart, the days ahead and favorite places.",
     date: "2022-07-30",
     image: "/images/weatherforecast.jpg",
     url: "https://forecastsweather.netlify.app",
@@ -92,7 +47,7 @@ export const projects: Project[] = [
   },
   {
     title: "Running Shoes",
-    theme: "E-commerce",
+    text: "An online shoe store with admin tools.",
     date: "2022-03-06",
     image: "/images/runningshoes.jpg",
     github: "https://github.com/lassopicasso/running-shoes.git",
@@ -100,7 +55,7 @@ export const projects: Project[] = [
   },
   {
     title: "Community Museum",
-    theme: "Museum",
+    text: "A website for a community science museum.",
     date: "2021-02-28",
     image: "/images/museum.jpg",
     url: "https://communitymuseumm.netlify.app",
@@ -109,7 +64,7 @@ export const projects: Project[] = [
   },
   {
     title: "Blogland",
-    theme: "Blog",
+    text: "A blog about strategy games, with WordPress as the CMS.",
     date: "2021-10-09",
     image: "/images/blog.jpg",
     github: "https://github.com/lassopicasso/Project-Exam---updated.git",
@@ -117,7 +72,7 @@ export const projects: Project[] = [
   },
   {
     title: "RainyDays",
-    theme: "E-commerce",
+    text: "An online store for rain jackets.",
     date: "2021-02-06",
     image: "/images/rainydays.jpg",
     github: "https://github.com/lassopicasso/cross-course-project-update.git",
